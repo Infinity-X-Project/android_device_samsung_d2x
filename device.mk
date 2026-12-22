@@ -20,9 +20,6 @@ $(call inherit-product, device/samsung/exynos9820-common/exynos9825.mk)
 # Inherit proprietary files
 $(call inherit-product, vendor/samsung/d2x/d2x-vendor.mk)
 
-# Camera
-$(call inherit-product, device/samsung/exynos9820-common/camera/linaro-camera.mk)
-
 # Setup dalvik vm configs
 $(call inherit-product, frameworks/native/build/phone-xhdpi-6144-dalvik-heap.mk)
 
